@@ -1,0 +1,16 @@
+parameter,description,value
+c_e,Entry cost,408.52502155828626
+alpha,Capital share,0.2833333333333333
+nu,Labor share,0.5666666666666667
+beta,Discount rate,0.96
+delta,Depreciation rate,0.065
+rho,Productivity shock persistence,0.969
+sigma_e,Productivity shock SD,0.0876
+phi_a,Resale value of assets,0.4
+kappa,Unsecured discount,0.1
+phi_c,Variable cost of reorganization,0.06709001505459167
+zeta,Fixed cost of reorganization,1265.828148874868
+theta,Lender's payoff in reorganization,0.2589853625304926
+P_x,Exog. prob. of fin. distress,0.012541525965491292
+c,Fixed cost of operation,32.140843972136246
+sigma_v,Valuation noise in bankruptcy,1.073231063491026

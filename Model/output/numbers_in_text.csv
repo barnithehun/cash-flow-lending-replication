@@ -1,0 +1,49 @@
+section,number,value
+3.2.1,"Small firms with (nearly) the same debt price for every tau, %",1.932272774261055
+4,"Fixed cost of reorganization, years of the average firm's wage bill",1.3318423945431193
+4,"Fixed cost of reorganization, % of the average firm's going-concern value",18.131074020128334
+4,"Fixed cost of reorganization, % of reorganized firms' average capital",38.05562364476279
+4,"Fixed cost of reorganization, % of reorganized firms' average going-concern value",20.526429745783553
+4,"Average credit spread, model, pp",2.0415908250270594
+4,"Average credit spread, data, pp",4.43897837517239
+4,"Risk-free interest rate, %",4.166666666666674
+5.1,"Average liquidation probability, baseline, %",41.44551475058517
+5.1,"Average liquidation probability, reform, %",31.17313110324831
+5.1,"Lowest debt of a borrower, baseline, USD million",1.6102620275609394
+5.1,"Interest rate of small firms that borrow before and after the reform, baseline distribution: baseline, %",8.498024148274434
+5.1,"Interest rate of small firms that borrow before and after the reform, baseline distribution: reform, %",6.004370197204172
+5.1,"Potential entrants that start producing, baseline, %",17.65839446924256
+5.1,"Potential entrants that start producing, reform, %",21.337191097819606
+5.1,"Y/L without credit frictions, % change",8.763771057128933
+5.1,"Output gain, % of baseline consumption",1.448046116107263
+5.1,"Entry costs saved, % of baseline consumption",0.4859054187560274
+5.1,"Share of the output gain absorbed by investment and fixed operating costs, %",35.78823794605412
+5.1,"Fixed cost saved per reorganization times reorganizations after the reform, % of baseline consumption",0.9365117254607198
+5.1,"Fall in total spending on the fixed cost of reorganization, % of baseline consumption",0.31261564849515205
+5.2,"Capital deepening measured by K/L, log points",0.5017244206712523
+5.2,"Firm mass, baseline relative to the economy without credit frictions",0.5095169225429668
+5.2,"Capital share of the middle third of firms by productivity, baseline, %",9.130709535570292
+5.2,"Capital share of the middle third of firms by productivity, reform10, %",10.075870175566845
+5.2,"Capital share of the middle third of firms by productivity, efficient, %",14.722613892946004
+6,"Fall in small firms' liquidation probability with 0.62 zeta, pp",11.632121410474372
+6,"Fall in small firms' liquidation probability with 0.62 zeta and the new firm distribution, pp",11.199072180567072
+6,"Cut in theta at which the gain in Y/L is lost, %",31.910126582278775
+6,"Consumption gain of the reform with a 50% lower theta, %",0.42438775470154955
+B,"Iterations until convergence, median",9.0
+B,"Solutions that converge in 8 to 11 iterations, %",91.17647058823529
+F.2,"Capital share of the top quintile, baseline, %",73.13713818862735
+F.2,"Capital share of the top quintile, efficient, %",56.5244382500176
+F.2,"Change in the capital share of the top quintile, reform, pp",-0.5288377176342607
+F.2,"Change in the capital share of the top quintile, larger reform, pp",-2.5971699162757176
+F.3,"Defaults of producing firms that end in liquidation, baseline, %",65.03612265231764
+F.3,"Defaults after the exogenous shock that end in liquidation, baseline, %",42.00772054904703
+F.3,"Defaults of producing firms that end in liquidation, reform, %",55.16427787066169
+F.3,"Defaults after the exogenous shock that end in liquidation, reform, %",31.54208640077546
+F.5,"S.d. of the preference shocks, basis points",74.70699961714958
+F.5,"Average cost of the preference shocks, basis points",6.266045555192327
+F.4,"A. Entrant without cash on hand: probability of default, %",15.365777177560716
+F.4,"A. Entrant without cash on hand: interest rate if liquidation is impossible, %",5.93071549727755
+F.4,"A. Entrant without cash on hand: interest rate if liquidation is certain, %",16.33897071837056
+F.4,"B. Firm with little cash on hand: probability of default, %",1.2545712031042642
+F.4,"B. Firm with little cash on hand: interest rate if liquidation is impossible, %",4.169132725332236
+F.4,"B. Firm with little cash on hand: interest rate if liquidation is certain, %",4.991227422010591

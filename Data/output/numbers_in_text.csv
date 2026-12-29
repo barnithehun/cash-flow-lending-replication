@@ -1,0 +1,38 @@
+section,number,value
+2,Chapter 7 and Chapter 11 cases filed 2010-2024,122246
+2,"Chapter 7 filings converted to Chapter 11, %",0.32245127135638085
+2,"Average days in Chapter 11, lowest across size classes",659.4572282405678
+2,"Average days in Chapter 11, highest across size classes",1229.17578125
+6,"Firms with liabilities up to $10m that file under Chapter 11, 2019, %",42.074212078869735
+6,"Firms with liabilities up to $10m that file under Chapter 11, 2024, %",47.54741661216481
+6,"Implied share of reorganized firms, 2019, %",13.842415773948144
+6,"Implied share of reorganized firms, 2024, %",25.628057553956832
+C.1,"Firm-quarters outside of the sample, %",23.363390190111943
+E.1,Debt contracts,132327
+E.1,Firms,8534
+E.1,"CF-based share of contracts, %",51.05836299470252
+E.1,"CF-based share of debt volume, %",81.81418267754351
+3.2.3,"Firm-quarters with more than one debt contract, %",76.92107808462416
+3.2.3,"Firm-quarters with asset-based and CF-based debt, %",48.34923705446724
+4,"Canadian firms, % of firms",22.05296461213968
+4,"Canadian firms, % of total liabilities",6.328026363899322
+C.2,"CF-based share of debt volume, 2010, %",76.68226273929653
+C.2,"CF-based share of debt volume, 2024, %",84.23401687485277
+D,"CF-based minus asset-based spread, assets up to $100m, pp",1.7104482423093144
+D,"Premium on CF-based debt with controls, assets up to $100m, pp",0.6151357223577776
+D,"Premium on CF-based debt with controls, p-value",6.119010155842093e-6
+C.3,"Debt to collateral, 2010-2019, all firms",0.6739885339066046
+C.3,"Debt to collateral, 2010-2019, small firms",0.5805810785388577
+C.3,"Debt to collateral, 2010-2019, large firms",0.7309532863359693
+C.3,"Interest rate, 2010-2019, all firms",6.210754647808305
+C.3,"Interest rate, 2010-2019, small firms",7.543645210433949
+C.3,"Interest rate, 2010-2019, large firms",5.3905658022533895
+C.3,"Liquidation prob., 2010-2019, all firms",0.43733690623305604
+C.3,"Liquidation prob., 2010-2019, small firms",0.6973174412791786
+C.3,"Liquidation prob., 2010-2019, large firms",0.2626148763775037
+C.3,"CF reliance, 2010-2019, all firms",0.5123920264655765
+C.3,"CF reliance, 2010-2019, small firms",0.40843043561684966
+C.3,"CF reliance, 2010-2019, large firms",0.5822602578578977
+C.3,"CF-based to total debt, 2010-2019, all firms",0.8047369819361003
+C.3,"CF-based to total debt, 2010-2019, small firms",0.2701054332933646
+C.3,"CF-based to total debt, 2010-2019, large firms",0.806231220593739
