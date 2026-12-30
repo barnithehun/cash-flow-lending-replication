@@ -1,7 +1,4 @@
 section,number,value
-3.2.1,"Small firms with (nearly) the same debt price for every tau, %",1.932272774261055
-4,"Fixed cost of reorganization, years of the average firm's wage bill",1.3318423945431193
-4,"Fixed cost of reorganization, % of the average firm's going-concern value",18.131074020128334
 4,"Fixed cost of reorganization, % of reorganized firms' average capital",38.05562364476279
 4,"Fixed cost of reorganization, % of reorganized firms' average going-concern value",20.526429745783553
 4,"Average credit spread, model, pp",2.0415908250270594
@@ -14,6 +11,8 @@ section,number,value
 5.1,"Interest rate of small firms that borrow before and after the reform, baseline distribution: reform, %",6.004370197204172
 5.1,"Potential entrants that start producing, baseline, %",17.65839446924256
 5.1,"Potential entrants that start producing, reform, %",21.337191097819606
+5.1,"Exit rate, baseline, %",3.799583407639859
+5.1,"Exit rate, reform, %",3.8797375428375562
 5.1,"Y/L without credit frictions, % change",8.763771057128933
 5.1,"Output gain, % of baseline consumption",1.448046116107263
 5.1,"Entry costs saved, % of baseline consumption",0.4859054187560274
@@ -35,6 +34,8 @@ F.2,"Capital share of the top quintile, baseline, %",73.13713818862735
 F.2,"Capital share of the top quintile, efficient, %",56.5244382500176
 F.2,"Change in the capital share of the top quintile, reform, pp",-0.5288377176342607
 F.2,"Change in the capital share of the top quintile, larger reform, pp",-2.5971699162757176
+F.3,"Default rate of producing firms, baseline, %",3.576110195009811
+F.3,"Liquidation rate of producing firms, baseline, %",2.3257634126086164
 F.3,"Defaults of producing firms that end in liquidation, baseline, %",65.03612265231764
 F.3,"Defaults after the exogenous shock that end in liquidation, baseline, %",42.00772054904703
 F.3,"Defaults of producing firms that end in liquidation, reform, %",55.16427787066169

@@ -54,17 +54,15 @@ function aggregates(E)
     return (r..., f..., YtoL = E.YtoL, KtoL = E.KtoL, liqprob = 100 * E.mom.all.liqprob)
 end
 A, AR = aggregates(Base_), aggregates(Reform)
-save_table("Table_4", DataFrame([(moment = name, baseline = A[key], reform = AR[key], change = in_pp ? AR[key] - A[key] : pct(AR[key], A[key]))
-    for (name, key, in_pp) in (("Output (Y)", :Y, false), ("Investment (I)", :I, false), ("Consumption (C)", :C, false),
-                               ("Productivity (Y/L)", :YtoL, false), ("Capital Intensity (K/L)", :KtoL, false),
-                               ("Total Firm Mass", :mass, false), ("Mean Employees", :employees, false), ("Entry Rate = Exit Rate (%)", :entry, true),
-                               ("Default Rate (%)", :default, true), ("Liquidation Rate (%)", :liquidation, true))]))
+save_table("Table_4", DataFrame([(moment = name, baseline = A[key], reform = AR[key], change = pct(AR[key], A[key]))
+    for (name, key) in (("Output (Y)", :Y), ("Investment (I)", :I), ("Consumption (C)", :C), ("Productivity (Y/L)", :YtoL),
+                        ("Capital Intensity (K/L)", :KtoL), ("Total Firm Mass", :mass), ("Mean Employees", :employees))]))
 
 
 ####### Table 5: only asset-based and only CF-based debt #######
-effects(a, b) = [b.liqprob - a.liqprob, pct(b.YtoL, a.YtoL), pct(b.mass, a.mass), pct(b.employees, a.employees), pct(b.KtoL, a.KtoL)]
+effects(a, b) = [b.liqprob - a.liqprob, pct(b.YtoL, a.YtoL), pct(b.KtoL, a.KtoL), pct(b.mass, a.mass), pct(b.employees, a.employees)]
 save_table("Table_5", DataFrame(
-    moment = ["Pr. Liquidation (pp)", "Productivity (Y/L) (%)", "Total firm mass (%)", "Mean employees (%)", "Capital Int. (K/L) (%)"],
+    moment = ["Pr. Liquidation (pp)", "Productivity (Y/L) (%)", "Capital Int. (K/L) (%)", "Total firm mass (%)", "Mean employees (%)"],
     both = effects(A, AR), only_AB = effects(aggregates(load_eq("AB_base")), aggregates(load_eq("AB_reform"))),
     only_CF = effects(aggregates(load_eq("CF_base")), aggregates(load_eq("CF_reform")))))
 
@@ -143,16 +141,9 @@ borrower(S) = S[:, 4] .> 0
 is_small(S) = 0 .< S[:, 4] .< p.Fcut
 rates(S) = 100 .* (1 ./ S[:, 9] .- 1)
 
-# Section 3.2.1: small firms whose debt price is nearly the same for every tau
-Q = debt_prices(Base_; ev = ev)
-indifferent = [maximum(q) - minimum(q) <= 0.001 for q in eachrow(Q)]
-in_text("3.2.1", "Small firms with (nearly) the same debt price for every tau, %", 100 * wmean(indifferent, c_base, is_small(S) .& (c_base .> 0)))
-
 # Section 4: the size of the fixed cost of reorganization
 mass = c_base[ev.s] .* ev.prob .* (ev.k .> 0)
 reorganized = mass .* ev.pdef .* (1 .- ev.liq)
-in_text("4", "Fixed cost of reorganization, years of the average firm's wage bill", p.zeta / (Base_.wage * wmean(ev.lab, mass)))
-in_text("4", "Fixed cost of reorganization, % of the average firm's going-concern value", 100 * p.zeta / wmean(ev.V_reo, mass))
 in_text("4", "Fixed cost of reorganization, % of reorganized firms' average capital", 100 * p.zeta / wmean(ev.k, reorganized))
 in_text("4", "Fixed cost of reorganization, % of reorganized firms' average going-concern value", 100 * p.zeta / wmean(ev.V_reo, reorganized))
 in_text("4", "Average credit spread, model, pp", m.all.rate - 100 * (1 / p.beta - 1))
@@ -173,6 +164,8 @@ in_text("5.1", "Interest rate of small firms that borrow before and after the re
 in_text("5.1", "Interest rate of small firms that borrow before and after the reform, baseline distribution: reform, %", wmean(rates(SR), c_base, both))
 in_text("5.1", "Potential entrants that start producing, baseline, %", 100 * sum(entrants(Base_)[producing(Base_)]) / Base_.m)
 in_text("5.1", "Potential entrants that start producing, reform, %", 100 * sum(entrants(Reform)[producing(Reform)]) / Reform.m)
+in_text("5.1", "Exit rate, baseline, %", A.entry)
+in_text("5.1", "Exit rate, reform, %", AR.entry)
 in_text("5.1", "Y/L without credit frictions, % change", pct(NoFriction.wage, Base_.wage))
 in_text("5.1", "Output gain, % of baseline consumption", 100 * (AR.Y - A.Y) / A.C)
 in_text("5.1", "Entry costs saved, % of baseline consumption", 100 * (A.entry_costs - AR.entry_costs) / A.C)
@@ -213,6 +206,8 @@ in_text("F.2", "Capital share of the top quintile, baseline, %", quintiles.basel
 in_text("F.2", "Capital share of the top quintile, efficient, %", quintiles.efficient[5])
 in_text("F.2", "Change in the capital share of the top quintile, reform, pp", quintiles.reform[5] - quintiles.baseline[5])
 in_text("F.2", "Change in the capital share of the top quintile, larger reform, pp", quintiles.reform10[5] - quintiles.baseline[5])
+in_text("F.3", "Default rate of producing firms, baseline, %", A.default)
+in_text("F.3", "Liquidation rate of producing firms, baseline, %", A.liquidation)
 for (name, E, e) in (("baseline", Base_, ev), ("reform", Reform, evR))
     w = cont_mass(E)[e.s] .* e.prob .* (e.k .> 0)
     in_text("F.3", "Defaults of producing firms that end in liquidation, $name, %", 100 * wmean(e.liq, w .* e.pdef))
